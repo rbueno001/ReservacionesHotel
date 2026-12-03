@@ -1,3 +1,5 @@
+package cr.ac.ucenfotec.bl.entities;
+
 public class Huesped {
     // Atributos
     private String nombreCompleto;
@@ -45,7 +47,7 @@ public class Huesped {
     // toString()
     @Override
     public String toString() {
-        return "Huesped{" +
+        return "cr.ac.ucenfotec.bl.entities.Huesped{" +
                 "nombreCompleto='" + nombreCompleto + '\'' +
                 ", numeroIdentificacion='" + numeroIdentificacion + '\'' +
                 ", telefono='" + telefono + '\'' +
